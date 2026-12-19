@@ -1,0 +1,10 @@
+{
+  "name": "campus-unfiltered",
+  "version": "1.0.0",
+  "description": "Anonymous social platform for one medical college. No npm dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js", "test": "node test/e2e.mjs" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}
